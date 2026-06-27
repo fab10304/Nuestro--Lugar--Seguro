@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro lugar secreto | Fabián & Paula</title>
+  <meta name="description" content="Un detalle romántico creado para Paula, con amor por Fabián." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="aurora aurora-one"></div>
+  <div class="aurora aurora-two"></div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <main id="app" class="locked">
+    <section id="lockScreen" class="lock-screen" aria-label="Entrada privada">
+      <div class="lock-card reveal">
+        <span class="eyebrow">Solo para Paula</span>
+        <h1>Hay historias que empiezan mucho antes de entenderlas.</h1>
+        <p>
+          La nuestra empezó hace años, se pausó, volvió a cruzarse y encontró su momento.
+        </p>
+        <form id="passwordForm" class="password-form">
+          <label for="passwordInput">Ingresa la palabra secreta</label>
+          <div class="input-row">
+            <input id="passwordInput" type="password" autocomplete="off" placeholder="Escríbela aquí..." />
+            <button type="submit">Entrar</button>
+          </div>
+          <p id="passwordError" class="error" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <div id="siteContent" class="site-content" aria-hidden="true">
+      <header class="hero" id="inicio">
+        <nav class="topbar">
+          <a href="#inicio" class="brand">F + P</a>
+          <button id="menuButton" class="menu-button" aria-label="Abrir menú">☰</button>
+          <div id="navLinks" class="nav-links">
+            <a href="#historia">Historia</a>
+            <a href="#contador">Tiempo</a>
+            <a href="#momentos">Momentos</a>
+            <a href="#amo">Amo de ti</a>
+            <a href="#cartas">Cartas</a>
+            <a href="#quiz">Quiz</a>
+          </div>
+        </nav>
+
+        <div class="hero-content reveal">
+          <span class="eyebrow">Bienvenida, Cosa</span>
+          <h2>Nuestro lugar secreto</h2>
+          <p id="typewriter" class="hero-text"></p>
+          <div class="hero-actions">
+            <a href="#historia" class="primary-button">Comenzar la historia</a>
+            <button id="musicButton" class="ghost-button" type="button">Reproducir The Reason</button>
+            <button id="secretButton" class="ghost-button" type="button">Tocar un detalle</button>
+          </div>
+        </div>
+
+        <p id="musicStatus" class="music-status" aria-live="polite"></p>
+        <audio id="bgMusic" src="assets/audio/the-reason.mp3" preload="metadata"></audio>
+
+        <div class="scroll-cue">Desliza para seguir ↓</div>
+      </header>
+
+      <section class="section intro-section reveal">
+        <div class="section-heading centered">
+          <span class="eyebrow">Antes de seguir</span>
+          <h2>Esto lo hice pensando en ti</h2>
+        </div>
+        <article class="letter-card main-letter">
+          <p>
+            Llevaba tiempo queriendo tener este detalle contigo. No es sencillo plasmar en una página todo lo que siento, todo lo que significas para mí y todo lo que quisiera decirte, pero aquí está.
+          </p>
+          <p>
+            Después de pensarlo tanto, quise hacer algo que naciera de mí, de mi tiempo, de lo que sé hacer y de todo el amor que te tengo.
+          </p>
+          <p>
+            Antes de continuar, quiero que tengas muy presente algo: <strong>te amo mucho</strong>. Gracias por ser mi apoyo incondicional, por estar a mi lado incluso cuando las cosas no son perfectas, por tu paciencia, por tu forma de quererme y por hacerme sentir que contigo vale la pena seguir construyendo.
+          </p>
+          <p class="signature">Con amor,<br />Fabián</p>
+        </article>
+      </section>
+
+      <section id="contador" class="section counter-section reveal">
+        <div class="section-heading centered">
+          <span class="eyebrow">Desde el 27 de julio de 2025</span>
+          <h2>Tiempo juntos</h2>
+          <p>Desde aquel día, más o menos a las 2:00 p.m., esta historia empezó a tener otra forma.</p>
+        </div>
+        <div class="counter-card" aria-label="Contador de tiempo juntos">
+          <div><strong id="daysTogether">0</strong><span>Días</span></div>
+          <div><strong id="hoursTogether">0</strong><span>Horas</span></div>
+          <div><strong id="minutesTogether">0</strong><span>Minutos</span></div>
+          <div><strong id="secondsTogether">0</strong><span>Segundos</span></div>
+        </div>
+      </section>
+
+      <section id="historia" class="section reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Nuestra historia</span>
+          <h2>No empezó por casualidad</h2>
+          <p>
+            Algunas historias no empiezan cuando dos personas se hacen novias. A veces empiezan mucho antes, cuando la vida apenas está guardando el momento correcto.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Desde el kínder</h3>
+              <p>Nos conocimos cuando estudiábamos en el kínder, en esa etapa donde uno todavía no imagina que alguien puede volver años después para significar tanto.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Caminos distintos</h3>
+              <p>En primero de primaria nos separamos y nos fuimos a colegios diferentes. La historia quedó pausada, pero no terminada.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>El reencuentro</h3>
+              <p>En décimo volvimos a hablar. Las cosas no se dieron en ese momento, pero quedó algo bonito: confianza, amistad y una conexión que seguía ahí.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>La universidad</h3>
+              <p>Con el tiempo, ya estando en la universidad, las cosas por fin encontraron su momento. Y esta vez no se sintió forzado: se sintió nuestro.</p>
+            </div>
+          </div>
+          <div class="timeline-item highlight">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>27 de julio de 2025</h3>
+              <p>El día en que te pedí que fueras mi novia. Una fecha que desde entonces tiene un lugar especial en mi vida.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="momentos" class="section reveal">
+        <div class="section-heading centered">
+          <span class="eyebrow">Recuerdos</span>
+          <h2>Momentos que guardo de nosotros</h2>
+        </div>
+        <div class="memory-grid">
+          <article class="memory-card">
+            <span>01</span>
+            <h3>La tarde en que pintamos mi cuarto</h3>
+            <p>Ese día no fue solo pintar paredes. Fue una tarde maravillosa porque estabas tú, ayudándome, acompañándome y convirtiendo algo normal en un recuerdo que jamás olvidaría.</p>
+          </article>
+          <article class="memory-card">
+            <span>02</span>
+            <h3>El partido al que me acompañaste</h3>
+            <p>La primera vez que salimos en esta última etapa fue a un partido mío. Para mí significó mucho verte ahí, apoyándome y estando presente.</p>
+          </article>
+          <article class="memory-card">
+            <span>03</span>
+            <h3>Helado, cine y primeros planes</h3>
+            <p>Antes de ser novios ya había momentos que nos acercaban: un helado, una ida a cine, conversaciones sencillas y planes que empezaban a decir algo sin decirlo.</p>
+          </article>
+          <article class="memory-card secret-memory" data-secret="¿Estás bien?">
+            <span>04</span>
+            <h3>Una frase que solo entendemos</h3>
+            <p>Hay chistes que nadie más comprendería. Este tiene su propia historia, su propio gesto y su propio lugar entre nosotros.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="amo" class="section reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Cosas que amo de ti</span>
+          <h2>Razones que tengo presentes</h2>
+          <p>Toca cada tarjeta para descubrir el mensaje.</p>
+        </div>
+        <div id="loveCards" class="love-grid"></div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading centered">
+          <span class="eyebrow">Cosas muy nuestras</span>
+          <h2>Lo cotidiano también es amor</h2>
+        </div>
+        <div class="ours-grid">
+          <div class="ours-card"><strong>Guitar Flash</strong><p>Porque hasta un juego se vuelve especial cuando lo comparto contigo.</p></div>
+          <div class="ours-card"><strong>Comediantes</strong><p>Porque reír contigo siempre se siente diferente.</p></div>
+          <div class="ours-card"><strong>Chismesito</strong><p>Porque contigo hasta las conversaciones más bobas se vuelven necesarias.</p></div>
+          <div class="ours-card"><strong>Cocinar</strong><p>Porque hay algo bonito en compartir esos momentos simples contigo.</p></div>
+        </div>
+      </section>
+
+      <section id="canciones" class="section songs-section reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Playlist</span>
+          <h2>Canciones que suenan a nosotros</h2>
+        </div>
+        <div class="song-list">
+          <a class="song-card" href="https://www.youtube.com/results?search_query=The+Reason+Hoobastank" target="_blank" rel="noopener">
+            <span>01</span>
+            <div><h3>The Reason — Hoobastank</h3><p>Porque hay canciones que parecen decir cosas que uno a veces no sabe expresar.</p></div>
+          </a>
+          <a class="song-card" href="https://www.youtube.com/results?search_query=Brillas+Leon+Larregui" target="_blank" rel="noopener">
+            <span>02</span>
+            <div><h3>Brillas — León Larregui</h3><p>Porque tú tienes algo que ilumina incluso los días más normales.</p></div>
+          </a>
+          <a class="song-card" href="https://www.youtube.com/results?search_query=Otra+como+tu+Eros+Ramazzotti" target="_blank" rel="noopener">
+            <span>03</span>
+            <div><h3>Otra como tú — Eros Ramazzotti</h3><p>Porque hay personas que simplemente no se repiten.</p></div>
+          </a>
+        </div>
+      </section>
+
+      <section id="cartas" class="section reveal">
+        <div class="section-heading centered">
+          <span class="eyebrow">Cartas secretas</span>
+          <h2>Abre esto cuando...</h2>
+          <p>Cada carta guarda algo que quiero que recuerdes.</p>
+        </div>
+        <div id="letterButtons" class="letter-buttons"></div>
+      </section>
+
+      <section class="section gallery-section reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Galería</span>
+          <h2>Fotos que pueden vivir aquí</h2>
+          <p>Paula, más adelante podrás subir aquí todas las fotos que signifiquen algo para ti: momentos simples, días importantes o recuerdos que quieras guardar en este lugar.</p>
+        </div>
+        <div class="photo-grid">
+          <div class="photo-placeholder"><span>Foto 1</span><p>El día que me gustaste más</p></div>
+          <div class="photo-placeholder"><span>Foto 2</span><p>Una foto que me hace feliz</p></div>
+          <div class="photo-placeholder"><span>Foto 3</span><p>Un recuerdo que guardaría mil veces</p></div>
+          <div class="photo-placeholder"><span>Foto 4</span><p>Mi lugar favorito: donde estás tú</p></div>
+        </div>
+      </section>
+
+      <section id="quiz" class="section reveal">
+        <div class="section-heading centered">
+          <span class="eyebrow">Mini juego</span>
+          <h2>¿Cuánto recuerdas de nosotros?</h2>
+          <p>Un detalle sencillo para recordar cosas que solo nosotros entendemos.</p>
+        </div>
+        <div class="quiz-card">
+          <div id="quizContent"></div>
+          <button id="nextQuestion" class="primary-button">Responder</button>
+        </div>
+      </section>
+
+      <section class="section final-section reveal">
+        <div class="final-card">
+          <span class="eyebrow">Para cerrar</span>
+          <h2>Paula, mi Cosa</h2>
+          <p>
+            Esta página no pretende decirlo todo, pero sí guardar una parte importante de lo que hemos sido y de lo que quiero seguir construyendo contigo.
+          </p>
+          <p>
+            Nuestra historia ha tenido pausas, vueltas y momentos para aprender. Aun así, me gusta que haya encontrado una forma de llegar hasta aquí.
+          </p>
+          <p>
+            Gracias por tu forma de ser, por tu corazón noble, por tu sonrisa, por tus ojos hermosos, por tu manera de tratarme y por estar conmigo.
+          </p>
+          <p>
+            Quiero seguir aprendiendo a quererte mejor, seguir riéndome contigo, seguir jugando, cocinando, hablando chismesito y cumpliendo muchos meses más a tu lado.
+          </p>
+          <h3>Te amo.</h3>
+          <p class="signature">Fabián</p>
+          <button id="confettiButton" class="primary-button" type="button">Guardar este momento</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button id="closeModal" class="modal-close" aria-label="Cerrar">×</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

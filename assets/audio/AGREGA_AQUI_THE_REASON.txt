@@ -1,0 +1,3 @@
+Coloca aquí el archivo de audio con el nombre: the-reason.mp3
+La página lo reproducirá con volumen bajo y se detendrá al terminar.
+Usa un archivo que tengas derecho a utilizar.
